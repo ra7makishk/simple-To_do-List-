@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart To-Do List</title>
+    <link rel="stylesheet" href=".//css/all.min.css">
+    <link rel="stylesheet" href=".//css/style.css">
+</head>
+
+<body>
+    <header>
+        <h2><i class="fas fa-tasks"></i> Smart To-Do List</h2>
+    </header>
+
+    <div class="app-container">
+        <div class="input-section">
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="Add a task and press Enter">
+                <button id="addTaskBtn"><i class="fas fa-plus"></i> Add</button>
+            </div>
+
+            <div class="controls">
+                <button id="allBtn"><i class="fas fa-list"></i> All</button>
+                <button id="activeBtn"><i class="fas fa-circle"></i> Active</button>
+                <button id="completedBtn"><i class="fas fa-check-circle"></i> Completed</button>
+                <input type="text" id="searchInput" placeholder="Search...">
+                <button id="clearCompletedBtn"><i class="fas fa-broom"></i> Clear Completed</button>
+            </div>
+        </div>
+
+        <div class="stats">
+            <span><i class="fas fa-list-ol"></i> Total: <span id="totalCount">0 |</span></span>
+            <span><i class="fas fa-circle"></i> Active: <span id="activeCount">0 | </span></span>
+            <span><i class="fas fa-check-circle"></i> Completed: <span id="completedCount">0 </span></span>
+        </div>
+
+        <ul id="taskList"></ul>
+
+        <footer><i class="fas fa-info-circle"></i> Tasks are saved in localStorage • CustomEvent 'items-changed' is used</footer>
+    </div>
+
+    <script src=".//javaScript/main.js"></script>
+</body>
+
+</html>
